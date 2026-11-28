@@ -308,7 +308,7 @@
    "flags": [
     "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -75 dB).",
     "Short dips below -55 dB around 158 s (may be deliberate).",
-    "The source body measures much quieter than the rest of the album (about -29 dB RMS against an album median of -15 dB); mastering gained it to the same loudness as the others.",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -29 dB RMS against a median of -15 dB, which points to a long fade-out or quiet outro.",
     "Wide loudness range in the source (LRA 10.1 LU)."
    ],
    "alternates": [],
